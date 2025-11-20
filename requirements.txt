@@ -1,0 +1,17 @@
+# Django Framework
+Django==4.2.7
+
+# Environment variables management
+python-dotenv==1.0.0
+
+# Excel file processing
+openpyxl==3.1.2
+
+# Production server (optional)
+gunicorn==21.2.0
+
+# Security and performance (optional for production)
+whitenoise==6.6.0
+
+# Development dependencies (optional)
+# django-debug-toolbar==4.2.0
